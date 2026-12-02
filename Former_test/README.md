@@ -263,12 +263,12 @@ In both graphs U, V, W are shared across all time steps.
   <br>
 </p>
 
-### 5b) (8 pts) Derive the mathematical expression for both the internal state s⁽ᵗ⁾ and the current hidden layer h⁽ᵗ⁾ of the LSTM cell.
-
 <p align="center">
   <img src="fig.6.png" alt="fig6_reference" width="75%">
   <br>
 </p>
+
+### 5b) (8 pts) Derive the mathematical expression for both the internal state s⁽ᵗ⁾ and the current hidden layer h⁽ᵗ⁾ of the LSTM cell.
 
 Notation: forget gate (bᶠ, Uᶠ, Wᶠ), input gate (bᵍ, Uᵍ, Wᵍ), output gate (bᵒ, Uᵒ, Wᵒ), cell input (b, U, W); activation σ(·); all variables are scalars.
 
