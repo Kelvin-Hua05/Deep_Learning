@@ -1,17 +1,17 @@
 """
-WiFi CSI HAR - v2 (cross-domain oriented)
+WiFi CSI HAR - v1 (cross-domain oriented)
 
-Why v2: v1 reached only ~0.30 macro-F1 (acc 0.40 < majority-class 0.51), i.e. it did not generalise
+Why v1: v1 reached only ~0.30 macro-F1 (acc 0.40 < majority-class 0.51), i.e. it did not generalise
 across users/rooms. Raw per-subcarrier amplitude carries a lot of room/device-specific static
-structure. v2 instead feeds the model *dynamics only*:
+structure. v1 instead feeds the model *dynamics only*:
   1. remove per-subcarrier mean (static component)
   2. STFT of every valid subcarrier  -> motion-frequency content (walk/run/jump/wave/breathe differ here)
   3. aggregate over valid subcarriers (mean & std)  -> invariant to subcarrier count / ordering / padding
   4. small 2D CNN on the (2, freq, time) map with SpecAugment
 
 Usage:
-    python train_csi_v2.py --data_dir DL --epochs 40
-    python train_csi_v2.py --data_dir DL --group env_group --folds 4
+    python train_csi_v1.py --data_dir DL --epochs 40
+    python train_csi_v1.py --data_dir DL --group env_group --folds 4
 """
 import argparse, os, time, random
 import numpy as np, pandas as pd
