@@ -1,5 +1,5 @@
 """
-WiFi CSI HAR - v3 (v2 + richer subcarrier statistics, lighter regularisation, AdaBN, multi-seed, param budget check)
+WiFi CSI HAR - v2 (v1 + richer subcarrier statistics, lighter regularisation, AdaBN, multi-seed, param budget check)
 
 Why v2: v1 reached only ~0.30 macro-F1 (acc 0.40 < majority-class 0.51), i.e. it did not generalise
 across users/rooms. Raw per-subcarrier amplitude carries a lot of room/device-specific static
