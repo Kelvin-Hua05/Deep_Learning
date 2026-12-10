@@ -8,6 +8,9 @@ structure. v2 instead feeds the model *dynamics only*:
   3. aggregate over valid subcarriers (mean & std)  -> invariant to subcarrier count / ordering / padding
   4. small 2D CNN on the (2, freq, time) map with SpecAugment
 
+Usage:
+    python train_csi_v2.py --data_dir DL --epochs 40
+    python train_csi_v2.py --data_dir DL --group env_group --folds 4
 """
 import argparse, os, time, random
 import numpy as np, pandas as pd
